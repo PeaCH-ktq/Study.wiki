@@ -2,7 +2,7 @@
 ##  立ち上げ方  
 ※インストールが終わった直後は勝手に立ち上がっているはずなのでこの手順は飛ばしていいです。  
 ターミナルのＶボタンを押してUbuntuを選択するとWSLとUbuntuが立ち上がります。  
-![Alt text](03_01.png)  
+![Alt text](https://github.com/PeaCH-ktq/Study/blob/main/03_01.png)  
 
 ## Ubuntuでよく使うコマンド（最低限）  
 ※<>で囲んでいる部分は<>を外して書き換えてください。
