@@ -8,3 +8,4 @@
 4.[Ubuntuの使い方](https://github.com/PeaCH-ktq/Study/wiki/WSL_04-Ubuntu%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 
 ## Git/GitHub
+https://www.canva.com/design/DAGPCYd9yYw/m_9INuZgUR1voSU0fzaEtQ/viewutm_content=DAGPCYd9yYw&utm_campaign=designshare&utm_medium=link&utm_source=editor
